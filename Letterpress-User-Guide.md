@@ -4,7 +4,7 @@ Welcome to the documentation wiki! Using the text editor, any user with a GitHub
 ### This is (you guessed it) an H3 header.
 
 Although you can't upload an image, you can link to one:
-[[/Mordor/eye.jpg|alt=Eye of Sauron]]
+[[/main/Harvest.jpg|alt=Harvest]]
 
 To Create steps, any user can use standard numbering, but the numbers are manually set:
 1. 
