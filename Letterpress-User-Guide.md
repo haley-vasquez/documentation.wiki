@@ -5,6 +5,7 @@ Welcome to the documentation wiki! Using the text editor, any user with a GitHub
 
 Although you can't upload an image, you can link to one:
 ![Harvest](https://drive.google.com/drive/u/0/folders/1GIjafN8nwqa65Qi6lwWi--606xvCNtz4)
+![](https://drive.google.com/drive/u/0/folders/1GIjafN8nwqa65Qi6lwWi--606xvCNtz4)
 
 To Create steps, any user can use standard numbering, but the numbers are manually set:
 1. 
