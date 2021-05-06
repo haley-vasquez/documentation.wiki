@@ -5,7 +5,7 @@ Welcome to the documentation wiki! Using the text editor, any user with a GitHub
 
 Although you can't upload an image, you can link to one:
 
-![[Harvest|align=center]](https://github.com/haley-vasquez/documentation/blob/main/Harvest.jpeg)
+![Harvest](https://github.com/haley-vasquez/documentation/blob/main/Harvest.jpeg)
 
 To Create steps, any user can use standard numbering, but the numbers are manually set:
 1. 
