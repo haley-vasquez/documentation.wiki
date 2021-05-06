@@ -4,6 +4,7 @@ Welcome to the documentation wiki! Using the text editor, any user with a GitHub
 ### This is (you guessed it) an H3 header.
 
 Although you can't upload an image, you can link to one:
+
 ![[Harvest|align=center]](https://github.com/haley-vasquez/documentation/blob/main/Harvest.jpeg)
 
 To Create steps, any user can use standard numbering, but the numbers are manually set:
